@@ -7,8 +7,17 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/icon-192.png">
 <meta name="theme-color" content="#1f4e79">
-<meta name="app-build" content="62">
-<link rel="stylesheet" href="styles.css?v=62">
+<meta name="app-build" content="63">
+<link rel="stylesheet" href="styles.css?v=63">
+<style>
+  .off-tag { color: #d00000; font-weight: 700; white-space: nowrap; }
+  .off-tag.off-other { font-weight: 400; font-size: 12px; }
+  tr.off-row td { color: #d00000; }
+  tr.off-warn td { background: #fff6e0; }
+  .off-title { color: #d00000; }
+  #off-table .off-mine { background: #fff1f1; }
+  .off-count { display: inline-block; min-width: 18px; padding: 0 5px; border-radius: 999px; background: #d00000; color: #fff; font-size: 11px; line-height: 18px; }
+</style>
 </head>
 <body>
 
@@ -39,7 +48,7 @@
 <!-- แอปหลัก -->
 <section id="scr-app" class="screen hidden">
   <header class="topbar no-print">
-    <div class="brand">อะไหล่ <span id="shop-name" class="muted"></span> <small class="muted" style="font-size:11px">v62</small></div>
+    <div class="brand">อะไหล่ <span id="shop-name" class="muted"></span> <small class="muted" style="font-size:11px">v63</small></div>
     <label class="branch-pick">สาขา <select id="branch-select"></select></label>
     <button id="sync-chip" class="chip" title="กดเพื่อส่งข้อมูลตอนนี้"></button>
     <span id="user-label" class="muted"></span>
@@ -54,6 +63,7 @@
     <button data-tab="credit">ค้างจ่าย</button>
     <button data-tab="po">ใบสั่งซื้อ</button>
     <button data-tab="customers">ลูกค้า</button>
+    <button data-tab="offstock">สต็อกนอกระบบ</button>
     <button data-tab="points" class="admin-only">สะสมแต้ม</button>
     <button data-tab="admin" class="admin-only">แอดมิน</button>
     <button data-tab="exec">สำหรับผู้บริหาร</button>
@@ -197,6 +207,30 @@
       </table>
     </div>
     <!-- สะสมแต้ม: ไฟล์อัปโหลดเข้าแอปสะสมแต้ม (แอดมิน) -->
+  </main>
+
+  <!-- สต็อกอะไหล่นอกระบบ (ออกใบกำกับใน NIDS ไปแล้ว ของยังอยู่) แยกสาขา -->
+  <main id="tab-offstock" class="tab hidden no-print">
+    <div class="card row">
+      <label>ดูสาขา<select id="off-branch"></select></label>
+      <input id="off-q" placeholder="ค้นรหัส / ชื่ออะไหล่">
+      <button id="btn-off-refresh">อัปเดตยอด</button>
+      <button id="btn-off-send" class="primary">โอนไปสาขาอื่น</button>
+      <button id="btn-off-history">ประวัติ</button>
+      <button id="btn-off-xls">ดาวน์โหลด Excel</button>
+      <button id="btn-off-import" class="admin-only">นำเข้าไฟล์ผลต่างตรวจนับ</button>
+      <button id="btn-off-add" class="admin-only">เพิ่ม / แก้ยอด</button>
+      <input type="file" id="off-file" accept=".xlsx,.xls,.xlsm,.csv" hidden>
+    </div>
+    <p class="small" id="off-msg"></p>
+    <p class="small muted">อะไหล่นอกระบบ = ออกใบกำกับใน NIDS ไปแล้วแต่ของยังอยู่ ขายรหัสที่มีนอกระบบ ระบบจะตัดนอกระบบก่อนให้เอง และใน Excel รายงานขายจะเป็นตัวแดง แยกหมวด "ไม่ต้องออกใบกำกับซ้ำ"</p>
+    <div class="card hidden" id="off-xfers"></div>
+    <div class="card scroll-x">
+      <table class="grid small" id="off-table">
+        <thead><tr><th>รหัสอะไหล่</th><th>ชื่ออะไหล่</th><th class="num">คงเหลือนอกระบบ</th><th class="num">ราคาขาย</th><th>มีที่สาขาอื่น</th><th></th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
   </main>
 
   <!-- ใบคุมบิลรายวัน -->
@@ -495,7 +529,7 @@
 <!-- พื้นที่พิมพ์ -->
 <div id="print-area" class="print-only"></div>
 
-<script src="config.js"></script>
+<script src="config.js?v=63"></script>
 <script src="vendor/xlsx.full.min.js" defer></script>
 <div id="busy" class="busy no-print" hidden aria-live="polite">
   <div class="busy-card">
@@ -508,7 +542,7 @@
     <div class="busy-slow" hidden>อินเทอร์เน็ตช้า ระบบยังทำงานอยู่</div>
   </div>
 </div>
-<script src="app.js?v=62"></script>
+<script src="app.js?v=63"></script>
 <a id="pcHome" href="https://script.google.com/macros/s/AKfycby7Uq7LYoz3JicaF99RcyT3tfWCw4ezXVOAwMVXXYJEicwfhWnf6xDnonvpTN1dRiNb/exec" target="_top" title="กลับหน้ารวมแอปเพื่อเปลี่ยนระบบ">
   <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>หน้าหลัก
 </a>
