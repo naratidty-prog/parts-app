@@ -215,7 +215,7 @@ function closeModal() { $('#modal').classList.add('hidden'); $('#modal-box').inn
 /* ================================================================ เริ่มต้น */
 
 // หน้า index.html กับ app.js ต้องเป็นรุ่นเดียวกัน ถ้าเบราว์เซอร์ยังจำหน้าเก่าไว้ ให้โหลดใหม่เอง (ไม่เกิน 3 ครั้ง)
-const APP_BUILD = '62';
+const APP_BUILD = '63';
 // โลโก้ร้านฝังไว้ในโปรแกรม (ไม่ต้องมีไฟล์รูปแยก)
 const LOGO = 'data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/6xaJSlACEQAAAAEAABZ/anVtYgAAAB5qdW1kYzJwYQARABCAAACqADibcQNjMnBhAAAAFllqdW1iAAAAR2p1bWRjMm1hABEAEIAAAKoAOJtxA3VybjpjMnBhOjFmOWQ4MTdlLTBjZjktNDZiMy05YmQzLWNiYmJmMWM0OTg2MwAAAAOUanVtYgAAAClqdW1kYzJhcwARABCAAACqADibcQNjMnBhLmFzc2VydGlvbnMAAAAAuWp1bWIAAABEanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5pbmdyZWRpZW50LnYzAAAAABhjMnNoOMP/6VrtiQ0haBwQm//9lQAAAG1jYm9yo2lkYzpmb3JtYXRqaW1hZ2UvanBlZ2ppbnN0YW5jZUlEeCx4bXA6aWlkOjg2YjBhNjE3LWRiZjctNDdlOS05NjA3LTE2MDcyODIzNzkwYmxyZWxhdGlvbnNoaXBocGFyZW50T2YAAAHianVtYgAAAEFqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmFjdGlvbnMudjIAAAAAGGMyc2gZjFNYNytUUHi3diaCx5OzAAABmWNib3KiZ2FjdGlvbnOComZhY3Rpb25rYzJwYS5vcGVuZWRqcGFyYW1ldGVyc6FraW5ncmVkaWVudHOBomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAg2J9GwXh7G2es8654UOFNYYlQzcDflv6b6H99IEz7J6RmYWN0aW9ueB1jb20uYW50aHJvcGljLmNsYXVkZS5wcm92aWRlZGpwYXJhbWV0ZXJzoXgfY29tLmFudGhyb3BpYy5vcmlnaW4tY29uZmlkZW5jZWd1bmtub3dua2Rlc2NyaXB0aW9ueGZDbGF1ZGUgcHJvdmlkZWQgdGhpcyBmaWxlIGF0IHRoZSByZXF1ZXN0IG9mIGEgdXNlciBhbmQgbWF5IGhhdmUgY3JlYXRlZCBvciBtb2RpZmllZCB0aGUgZmlsZSBjb250ZW50cy5tc29mdHdhcmVBZ2VudKFkbmFtZWZDbGF1ZGVyYWxsQWN0aW9uc0luY2x1ZGVk9QAAAMhqdW1iAAAAQGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaGFzaC5kYXRhAAAAABhjMnNo9k7BnVtM6C6uOgA4de2k+AAAAIBjYm9ypWNhbGdmc2hhMjU2Y3BhZE4AAAAAAAAAAAAAAAAAAGRoYXNoWCCKPAeIqnebPOxi0Nf0c6mkHCzdR2lLGCJAhIOeQ1Br8mRuYW1lbmp1bWJmIG1hbmlmZXN0amV4Y2x1c2lvbnOBomVzdGFydBRmbGVuZ3RoGRaLAAACPmp1bWIAAAAnanVtZGMyY2wAEQAQgAAAqgA4m3EDYzJwYS5jbGFpbS52MgAAAAIPY2JvcqVjYWxnZnNoYTI1NmlzaWduYXR1cmV4TXNlbGYjanVtYmY9L2MycGEvdXJuOmMycGE6MWY5ZDgxN2UtMGNmOS00NmIzLTliZDMtY2JiYmYxYzQ5ODYzL2MycGEuc2lnbmF0dXJlamluc3RhbmNlSUR4LHhtcDppaWQ6NmRiNmY3ZmUtMzUwOS00MGJhLWIxMTMtOTg5MTBmMmUxMmFkcmNyZWF0ZWRfYXNzZXJ0aW9uc4OiY3VybHgtc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5pbmdyZWRpZW50LnYzZGhhc2hYICDYn0bBeHsbZ6zzrnhQ4U1hiVDNwN+W/pvof30gTPsnomN1cmx4KnNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuYWN0aW9ucy52MmRoYXNoWCA0nGrGMsW0+kSQ79AbsSE+ZiIVZqxtlrCfp4ArGnSoBKJjdXJseClzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmhhc2guZGF0YWRoYXNoWCBD8gytc3YUWdmaqIphGf/++bUfxlgFwn7eQq+T2FBVT3RjbGFpbV9nZW5lcmF0b3JfaW5mb6NkbmFtZW9BbnRocm9waWMgRmlsZXNndmVyc2lvbmUxLjAuMGtzcGVjVmVyc2lvbmUyLjQuMAAAEDhqdW1iAAAAKGp1bWRjMmNzABEAEIAAAKoAOJtxA2MycGEuc2lnbmF0dXJlAAAAEAhjYm9y0oRZAhKiASYYIVkCCjCCAgYwggGNoAMCAQICFEDloAruwjnQvriD+gZCBT1nVRMAMAoGCCqGSM49BAMDMEkxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMS4wLAYDVQQDEyVBbnRocm9waWMgQ29udGVudCBDcmVkZW50aWFscyBSb290IENBMB4XDTI2MDgwNzE4NDM1NloXDTI4MDgwNjE5NDM1NlowRDEXMBUGA1UEChMOQW50aHJvcGljLCBQQkMxKTAnBgNVBAMTIEFudGhyb3BpYyBDbGF1ZGUgQ29udGVudCBTaWduaW5nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEmHoKa8tQGAUU1TS9QqU5W0Tp2N3XsvlK7BfQt6YWKwEzd2R3/dzKPEUDdCjlLjp9fT+KFjRVnuZ9v0oXvTe3k6NYMFYwDgYDVR0PAQH/BAQDAgeAMBUGA1UdJQQOMAwGCisGAQQBg+heAgEwDAYDVR0TAQH/BAIwADAfBgNVHSMEGDAWgBTOUeIEgU5kWyP448TPmj6cwddcwjAKBggqhkjOPQQDAwNnADBkAjAxcx0UngF60stVjs5G4T2eiptsBk5mf9oCtfJPAUBl8qs/PEXa8+gk1/X5QJ2DVcYCMHBfXN31YapiSqYvlIWrDVDJKOvXMl+kkz37Wt0PBI8sw486Mq6JeOhT+lRR4b1HCaFjcGFkWQ2eAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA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';
 function buildMismatch() {
@@ -282,6 +282,7 @@ async function startSession(sess) {
   renderSync();
   await loadPartsFromDb();
   await loadCustomers();
+  await offLoadLocal();
   newSale();
   await refreshPending();
   renderSync();
@@ -303,6 +304,7 @@ async function startSession(sess) {
   })();
   clearInterval(S._timer);
   S._timer = setInterval(syncNow, SYNC_EVERY_MS);
+  offStart();
 }
 
 function fillBranchSelects() {
@@ -686,6 +688,7 @@ async function syncNow(force) {
         if (ok) {
           await DB.del('queue', op.op_id);
           await markSynced(op, true);
+          try { await offAfterSync(op); } catch (e) { /* ไม่ให้เรื่องนอกระบบขวางการส่งบิล */ }
         } else if (isTransient(r.error)) {
           // คงไว้เป็นรอส่ง รอบหน้าส่งใหม่เอง
           op.tries = (op.tries || 0) + 1; op.error = r.error;
@@ -897,7 +900,10 @@ function addToCart(p, qty = 1) {
 
 function partBadge(code) {
   const p = findPart(code);
-  if (!p) return '';
+  if (!p) return offTag(code);
+  return partBadgeBase(p) + offTag(code);
+}
+function partBadgeBase(p) {
   if (p.status === PART_PENDING) return ' <span class="badge pending" title="พนักงานเพิ่มด่วน ลดราคาไม่ได้จนกว่าแอดมินตรวจ">รอตรวจ</span>';
   if (p.maxDisc !== '' && p.maxDisc != null && num(p.maxDisc) < branchPct()) return ` <span class="badge" title="อะไหล่ตัวนี้ลดได้น้อยกว่าปกติ">${num(p.maxDisc) ? 'ลดได้ ' + num(p.maxDisc) + '%' : 'ลดไม่ได้'}</span>`;
   return '';
@@ -936,7 +942,7 @@ function scan(code) {
   if (m) { qty = num(m[1]); code = m[2]; }
   const p = findPart(code);
   $('#scan-msg').textContent = '';
-  if (p) { addToCart(p, qty); return; }
+  if (p) { addToCart(p, qty); const t = offTag(p.code); if (t) $('#scan-msg').innerHTML = esc(p.code) + t; return; }
   if (!S.partsList.length) { $('#scan-msg').textContent = 'ยังไม่มีข้อมูลอะไหล่ในเครื่อง ต่ออินเทอร์เน็ตเพื่อโหลดก่อน'; return; }
   $("#scan-msg").textContent = `ไม่พบรหัส "${code}" ค้นหาจากชื่อ หรือกด เพิ่มอะไหล่ด่วน`;
   openPartSearch(code, (pp) => addToCart(pp, qty));
@@ -951,7 +957,7 @@ function openPartSearch(q, onPick, opt = {}) {
   if ($('#ps-add', box)) $('#ps-add', box).onclick = () => { const v = $('#ps-q', box).value.trim(); closeModal(); quickAddPart(/\s/.test(v) ? '' : v, v, onPick); };
   const run = () => {
     found = searchParts($('#ps-q', box).value);
-    $('#ps-body', box).innerHTML = found.map((p, i) => `<tr class="clickable" data-pick="${i}"><td>${esc(p.code)}</td><td>${esc(p.name)}</td><td>${esc(p.model)}</td><td class="num">${money(p.price)}</td></tr>`).join('')
+    $('#ps-body', box).innerHTML = found.map((p, i) => `<tr class="clickable" data-pick="${i}"><td>${esc(p.code)}</td><td>${esc(p.name)}${offTag(p.code)}</td><td>${esc(p.model)}</td><td class="num">${money(p.price)}</td></tr>`).join('')
       || '<tr><td colspan="4" class="muted">ไม่พบ</td></tr>';
   };
   $('#ps-q', box).oninput = run;
@@ -1027,9 +1033,10 @@ async function saveSale(print) {
     lines: lines.map((l, i) => ({ line: i + 1, code: l.code, name: l.name, model: l.model, qty: num(l.qty), unit: num(l.unit), amount: round2(num(l.qty) * num(l.unit)) }))
   };
   await DB.put('bills', Object.assign({ _sync: 'pending' }, bill));
+  const offN = await offNoteSale(bill);
   await enqueue({ type: 'createBill', bill, approval: ap ? ap.approval : undefined });
   if (S.cart.fromEst) await markEstimateBilled(S.cart.fromEst, no);
-  toast('บันทึกบิล ' + no + ' แล้ว');
+  toast('บันทึกบิล ' + no + ' แล้ว' + (offN ? ` · ตัดอะไหล่นอกระบบ ${offN} ชิ้น` : ''), offN ? 5000 : 3500);
   S.printBill = bill;
   renderPrintPreview(bill);
   if (print) printBill(bill);
@@ -1837,6 +1844,7 @@ async function loadReport() {
   S.report = { from, to, branch, bills };
   $('#rep-msg').textContent = source + ` · ${bills.length} บิล`;
   renderReport();
+  if (offUrl()) offAllocsFor(bills).then((o) => { if (S.report && S.report.bills === bills) { S.report.off = o.map; renderReport(); } }).catch(() => {});
 }
 
 function reportRows(bills, includeVoid) {
@@ -1868,12 +1876,19 @@ function renderReport() {
     : f === 'ret' ? R.bills.filter((b) => b.type === 'คืน' && b.status !== 'ยกเลิก')
     : f === 'credit' ? R.bills.filter((b) => b.pay_method === PAY_CREDIT && b.status === 'ปกติ' && !b.settled_date) : R.bills;
   $('#rep-filter-count').textContent = f === 'all' ? '' : `${shown.length} บิล`;
+  const offLeft = new Map();   // จำนวนนอกระบบที่ยังไม่ได้แสดง ต่อบิล ต่อรหัส
   $('#rep-table tbody').innerHTML = reportRows(shown, true).map(({ b, l, first }) => {
-    const cls = b.status === 'ยกเลิก' || l.status === 'ยกเลิก' ? 'void' : b.type === 'คืน' ? 'ret' : '';
+    let offQ = 0;
+    if (R.off && R.off.has(b.bill_no) && b.status !== 'ยกเลิก' && l.status !== 'ยกเลิก') {
+      if (!offLeft.has(b.bill_no)) offLeft.set(b.bill_no, new Map(R.off.get(b.bill_no)));
+      const m = offLeft.get(b.bill_no), k = codeKey(l.code);
+      offQ = Math.min(Math.abs(num(l.qty)), m.get(k) || 0); if (offQ) m.set(k, m.get(k) - offQ);
+    }
+    const cls = (b.status === 'ยกเลิก' || l.status === 'ยกเลิก' ? 'void' : b.type === 'คืน' ? 'ret' : '') + (offQ ? ' off-row' : '');
     const st = b.status === 'ยกเลิก' ? 'ยกเลิก' : b.type === 'คืน' ? 'คืน' : '';
     const sync = b._sync === 'pending' ? ' <span class="badge pending">รอส่ง</span>' : b._sync === 'error' ? ' <span class="badge error">ไม่สำเร็จ</span>' : '';
     return `<tr class="clickable ${cls}" data-bill="${esc(b.bill_no)}"><td>${first ? esc(b.bill_no) : ''}</td><td>${first ? thDate(b.date) : ''}</td>
-      <td>${esc(l.code)}</td><td>${esc(l.name)}</td><td>${esc(l.model)}</td><td class="num">${l.qty}</td><td class="num">${money(l.unit)}</td><td class="num">${money(l.amount)}</td>
+      <td>${esc(l.code)}</td><td>${esc(l.name)}${offQ ? ` <span class="off-tag">นอกระบบ ${offQ}${offQ < Math.abs(num(l.qty)) ? ' จาก ' + Math.abs(num(l.qty)) : ''} ชิ้น</span>` : ''}</td><td>${esc(l.model)}</td><td class="num">${l.qty}</td><td class="num">${money(l.unit)}</td><td class="num">${money(l.amount)}</td>
       <td>${first ? esc(b.customer_name) : ''}</td><td class="num">${first ? money(b.total) : ''}</td><td class="num">${first ? money(b.discount) : ''}</td>
       <td class="num">${first ? money(b.net) : ''}</td><td>${first ? st + sync : ''}</td><td>${first ? esc([payText(b), orderText(b, false)].filter(Boolean).join(' · ')) : ''}</td></tr>`;
   }).join('') || '<tr><td colspan="14" class="muted">ไม่มีบิล</td></tr>';
@@ -2392,26 +2407,48 @@ function bindNoPoint() {
   };
 }
 
-function exportExcel() {
+async function exportExcel() {
   const R = S.report;
   if (!R) return toast('กด "แสดง" ก่อน');
-  if (!window.XLSX) return toast('ตัวสร้าง Excel ยังโหลดไม่เสร็จ ลองใหม่อีกครั้ง');
   const pending = R.bills.filter((b) => b._sync === 'pending').length;
   if (pending && !confirm(`มี ${pending} บิลที่ยังไม่ได้ส่งขึ้นระบบ จะดาวน์โหลดรวมไว้ด้วยไหม?`)) return;
-  const head = ['ใบเสร็จเลขที่', 'วันที่', 'รหัสอะไหล่', 'ชื่ออะไหล่', 'รุ่น', 'จำนวน', 'หน่วยละ', 'จำนวนเงิน', 'ชื่อผู้ซื้อ', 'รวมเงิน', 'ส่วนลด', 'เหลือ', 'สาขา', 'ประเภท', 'อ้างอิงบิล', 'ชำระโดย', 'รายละเอียดการโอน', 'หมายเหตุ', 'ผู้อนุมัติ'];
-  const data = [head];
-  reportRows(R.bills, false).forEach(({ b, l, first }) => {
-    data.push([b.bill_no, thDate(b.date), l.code, l.name, l.model, num(l.qty), round2(num(l.unit)), round2(num(l.amount)),
-      first ? b.customer_name : '', first ? round2(num(b.total)) : '', first ? round2(num(b.discount)) : '', first ? round2(num(b.net)) : '',
-      branchInfo(b.branch).name, b.type, b.ref_bill || '', b.pay_method || '', b.pay_ref || '', orderText(b), b.approved_by || '']);
+  // อะไหล่นอกระบบ (ออกใบกำกับใน NIDS ไปแล้ว): ตัวแดง และแยกหมวดไว้ในแผ่นที่ 2
+  busy(true, 'กำลังเตรียม Excel');
+  let off;
+  try { off = await offAllocsFor(R.bills); } finally { busy(false); }
+  R.off = off.map;
+  const head = ['ใบเสร็จเลขที่', 'วันที่', 'รหัสอะไหล่', 'ชื่ออะไหล่', 'รุ่น', 'จำนวน', 'หน่วยละ', 'จำนวนเงิน', 'ชื่อผู้ซื้อ', 'รวมเงิน', 'ส่วนลด', 'เหลือ', 'สาขา', 'ประเภท', 'อ้างอิงบิล', 'ชำระโดย', 'รายละเอียดการโอน', 'หมายเหตุ', 'ผู้อนุมัติ', 'นอกระบบ'];
+  const data = [{ s: 1, v: head }], inSys = [], offSys = [];
+  R.bills.forEach((b) => {
+    if (b.status === 'ยกเลิก') return;
+    const lines = (b.lines || []).filter((l) => l.status !== 'ยกเลิก');
+    offSplitLines(b, lines, off.map).forEach(({ l, qty, off: isOff }, i) => {
+      const first = i === 0, amount = round2(qty * num(l.unit));
+      data.push({ s: isOff ? 2 : 0, v: [b.bill_no, thDate(b.date), l.code, l.name, l.model, qty, round2(num(l.unit)), amount,
+        first ? b.customer_name : '', first ? round2(num(b.total)) : '', first ? round2(num(b.discount)) : '', first ? round2(num(b.net)) : '',
+        branchInfo(b.branch).name, b.type, b.ref_bill || '', b.pay_method || '', b.pay_ref || '', orderText(b), b.approved_by || '', isOff ? 'นอกระบบ' : ''] });
+      (isOff ? offSys : inSys).push([b.bill_no, thDate(b.date), l.code, l.name, l.model, qty, round2(num(l.unit)), amount, b.customer_name, branchInfo(b.branch).name, b.type, b.ref_bill || '']);
+    });
   });
-  const ws = XLSX.utils.aoa_to_sheet(data);
-  ws['!cols'] = [12, 11, 18, 34, 16, 7, 10, 11, 26, 10, 9, 10, 12, 7, 12, 9, 26, 20, 10].map((w) => ({ wch: w }));
-  const wb = XLSX.utils.book_new();
-  XLSX.utils.book_append_sheet(wb, ws, 'บันทึกขายอะไหล่');
+  const h2 = ['ใบเสร็จเลขที่', 'วันที่', 'รหัสอะไหล่', 'ชื่ออะไหล่', 'รุ่น', 'จำนวน', 'หน่วยละ', 'จำนวนเงิน', 'ชื่อผู้ซื้อ', 'สาขา', 'ประเภท', 'อ้างอิงบิล'];
+  const tot = (rows) => [round2(rows.reduce((s, r) => s + r[5], 0)), round2(rows.reduce((s, r) => s + r[7], 0))];
+  const t1 = tot(inSys), t2 = tot(offSys);
+  const g = [
+    { s: 6, v: [`หมวดที่ 1  อะไหล่ในระบบ (ต้องออกใบกำกับใน NIDS)  ${inSys.length} รายการ`] },
+    { s: 1, v: h2 }, ...inSys.map((v) => ({ s: 0, v })), { s: 3, v: ['', '', '', 'รวมหมวดที่ 1', '', t1[0], '', t1[1]] }, { s: 0, v: [] },
+    { s: 5, v: [`หมวดที่ 2  อะไหล่นอกระบบ (ออกใบกำกับใน NIDS ไปแล้ว ไม่ต้องออกซ้ำ)  ${offSys.length} รายการ`] },
+    { s: 1, v: h2 }, ...offSys.map((v) => ({ s: 2, v })), { s: 4, v: ['', '', '', 'รวมหมวดที่ 2 (นอกระบบ)', '', t2[0], '', t2[1]] }
+  ];
+  if (!offUrl()) g.push({ s: 0, v: [] }, { s: 3, v: ['ยังไม่ได้ติดตั้งระบบสต็อกนอกระบบ ทุกรายการจึงอยู่ในหมวดที่ 1'] });
+  if (off.note) g.push({ s: 0, v: [] }, { s: 4, v: ['หมายเหตุ: ' + off.note] });
   const bname = R.branch === '*' ? 'ทุกสาขา' : branchInfo(R.branch).name;
   const dname = R.from === R.to ? R.from : R.from + '_ถึง_' + R.to;
-  XLSX.writeFile(wb, `ขายอะไหล่_${bname}_${dname}.xlsx`);
+  xlsxDownload([
+    { name: 'บันทึกขายอะไหล่', freeze: true, cols: [12, 11, 18, 34, 16, 7, 10, 11, 26, 10, 9, 10, 12, 7, 12, 9, 26, 20, 10, 9], rows: data },
+    { name: 'แยกในระบบ-นอกระบบ', cols: [12, 11, 18, 34, 16, 7, 10, 11, 26, 12, 7, 12], rows: g }
+  ], `ขายอะไหล่_${bname}_${dname}.xlsx`);
+  if (off.note) toast(off.note, 7000);
+  renderReport();
 }
 
 /* ================================================================ ใบคุมบิลรายวัน (ฝ่ายบัญชี) */
@@ -3367,6 +3404,7 @@ function switchTab(name) {
   if (name === 'control') { if (!$('#ctl-date').value) $('#ctl-date').value = todayISO(); loadControl(); }
   if (name === 'credit') { loadCredit(); $('#cr-q').focus(); }
   if (name === 'po') openPOTab();
+  if (name === 'offstock') offOpen();
   document.body.classList.toggle('ex-mode', name === 'exec');
   if (name === 'exec') exOpen();
   if (name === 'points' && $('#pts-cus').options.length < 2) loadPointMembers();
@@ -3394,7 +3432,7 @@ function bindStatic() {
   $('#btn-logout').onclick = async () => {
     if (S.pending && !confirm(`ยังมี ${S.pending} รายการรอส่ง (ข้อมูลไม่หาย จะส่งเมื่อมีคนเข้าระบบในเครื่องนี้) ออกจากระบบ?`)) return;
     await DB.kv.set('session', null);
-    clearInterval(S._timer);
+    clearInterval(S._timer); clearInterval(S._offTimer);
     S.token = ''; S.user = null; S.report = null; S.execCode = ''; document.body.classList.remove('ex-mode');
     showLogin();
   };
@@ -3478,6 +3516,7 @@ function bindStatic() {
   $$('#rep-filter button').forEach((x) => { x.onclick = () => { S.repFilter = x.dataset.f; renderReport(); }; });
   bindPoints();
   bindNoPoint();
+  bindOff();
   bindExec();
   $('#rep-table').onclick = (e) => { const tr = e.target.closest('[data-bill]'); if (tr) openBill(tr.dataset.bill); };
 
@@ -3539,6 +3578,519 @@ function bindStatic() {
   $('#pf-results').onclick = (e) => { const r = e.target.closest('[data-pf]'); if (r) fillPartForm(findPart(r.dataset.pf)); };
   $('#parts-file').onchange = (e) => { if (e.target.files[0]) importPartsFile(e.target.files[0]); e.target.value = ''; };
   $('#hp-file').onchange = (e) => { if (e.target.files[0]) importHondaPdf(e.target.files[0]); e.target.value = ''; };
+}
+
+
+/* ================================================================ สต็อกอะไหล่นอกระบบ (รุ่น 63) */
+// "นอกระบบ" = อะไหล่ที่ออกใบกำกับใน NIDS ไปแล้ว แต่ของยังอยู่ที่สาขา แยกยอดตามสาขา
+// ข้อมูลอยู่ที่สคริปต์แยก (OFF_URL ใน config.js) ตรวจสิทธิ์ด้วย token เดิมของผู้ใช้
+// ขายแล้วจะตัดนอกระบบก่อนเสมอ ตัดจริงหลังบิลขึ้นระบบหลักสำเร็จ (บิลที่ส่งไม่สำเร็จจะไม่ไปตัดสต็อก)
+
+const OFF_EVERY_MS = 120000;
+function offUrl() { return String((window.APP_CONFIG && window.APP_CONFIG.OFF_URL) || (S.settings && S.settings.offstock_url) || '').trim(); }
+
+async function offApi(action, body = {}, label) {
+  const url = offUrl();
+  if (!url) throw new Error('ยังไม่ได้ตั้งลิงก์ระบบสต็อกนอกระบบ (OFF_URL ใน config.js)');
+  if (label) busy(true, label);
+  try {
+    let res;
+    try {
+      res = await fetch(url, { method: 'POST', redirect: 'follow', headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+        body: JSON.stringify(Object.assign({ action, token: S.token }, body)) });
+    } catch (e) { throw new NetError('ติดต่อระบบสต็อกนอกระบบไม่ได้ (ไม่มีอินเทอร์เน็ต?)'); }
+    if (!res.ok) throw new NetError('ระบบสต็อกนอกระบบตอบกลับผิดพลาด ' + res.status);
+    let j;
+    try { j = await res.json(); } catch (e) { throw new NetError('ระบบสต็อกนอกระบบตอบกลับผิดรูปแบบ (ตรวจลิงก์ OFF_URL)'); }
+    if (!j.ok) throw new Error(j.error);
+    return j.data;
+  } finally { if (label) busy(false); }
+}
+
+// S.off.stock: Map รหัส(ตัวใหญ่) -> { code, name, by: { สาขา: จำนวน } }
+function offSetSnap(d, save = true) {
+  if (!d || !d.stock) return;
+  const m = new Map();
+  d.stock.forEach((r) => {
+    const k = codeKey(r.code);
+    if (!m.has(k)) m.set(k, { code: r.code, name: r.name, by: {} });
+    const e = m.get(k); e.by[r.branch] = (e.by[r.branch] || 0) + num(r.qty); if (!e.name) e.name = r.name;
+  });
+  S.off = { stock: m, transfers: d.transfers || [], at: d.at || nowISO(), raw: d };
+  if (save) DB.kv.set('offSnap', { stock: d.stock, transfers: d.transfers || [], at: S.off.at });
+  if ($('#tab-offstock') && !$('#tab-offstock').classList.contains('hidden')) offRender();
+  offBadge();
+}
+async function offLoadLocal() {
+  S.offUse = (await DB.kv.get('offUse')) || {};
+  const d = await DB.kv.get('offSnap');
+  if (d) offSetSnap(d, false); else S.off = { stock: new Map(), transfers: [], at: '' };
+}
+
+// จำนวนที่บิลในเครื่องใช้ไปแล้วแต่ระบบนอกระบบยังไม่ได้ตัด (ให้หน้าค้นหาแสดงยอดที่เหลือจริง)
+function offLocalUse(code, branch) {
+  const k = codeKey(code); let n = 0;
+  Object.values(S.offUse || {}).forEach((u) => { if (u.branch === branch && u.codes[k]) n += u.codes[k]; });
+  return n;
+}
+function offAvail(code, branch = S.branch) {
+  const e = S.off && S.off.stock.get(codeKey(code));
+  return Math.max(0, (e ? num(e.by[branch]) : 0) - offLocalUse(code, branch));
+}
+// ตัวแดง: มีของนอกระบบที่สาขานี้ / สาขาอื่น
+function offTag(code) {
+  if (!S.off) return '';
+  const e = S.off.stock.get(codeKey(code));
+  if (!e) return '';
+  const here = offAvail(code);
+  const others = Object.keys(e.by).filter((b) => b !== S.branch && offAvail(code, b) > 0).map((b) => `${branchInfo(b).name} ${offAvail(code, b)}`);
+  let h = '';
+  if (here > 0) h += ` <span class="off-tag" title="ออกใบกำกับใน NIDS ไปแล้ว ของยังอยู่ที่สาขานี้ ขายแล้วระบบตัดนอกระบบก่อน">นอกระบบ ${here} ชิ้น</span>`;
+  if (others.length) h += ` <span class="off-tag off-other" title="ขอโอนจากสาขาอื่นได้ที่แท็บ สต็อกนอกระบบ">นอกระบบสาขาอื่น: ${esc(others.join(', '))}</span>`;
+  return h;
+}
+
+// ตอนกดบันทึกบิลขาย: จดไว้ว่าบิลนี้น่าจะตัดนอกระบบเท่าไร (ยอดจริงคิดที่ระบบตอนส่ง)
+async function offNoteSale(bill) {
+  if (!offUrl() || !S.off) return 0;
+  const codes = {}; let n = 0;
+  const used = {};
+  bill.lines.forEach((l) => {
+    const k = codeKey(l.code), have = offAvail(l.code, bill.branch) - (used[k] || 0);
+    const q = Math.min(Math.abs(num(l.qty)), Math.max(0, have));
+    if (q > 0) { codes[k] = (codes[k] || 0) + q; used[k] = (used[k] || 0) + q; n += q; }
+  });
+  if (n) { S.offUse[bill.bill_no] = { branch: bill.branch, codes }; await DB.kv.set('offUse', S.offUse); }
+  return n;
+}
+
+// เรียกหลังรายการในคิวขึ้นระบบหลักสำเร็จ: ส่งต่อให้ระบบนอกระบบตัด/คืนยอด
+async function offAfterSync(op) {
+  if (!offUrl()) return;
+  const lines = (arr) => (arr || []).filter((l) => l.status !== 'ยกเลิก').map((l) => ({ code: l.code, name: l.name, qty: Math.abs(num(l.qty)) }));
+  let o = null;
+  if (op.type === 'createBill') {
+    const b = op.bill;
+    if (b.type === 'คืน') return;
+    o = { bill_no: b.bill_no, branch: b.branch, type: 'ขาย', date: b.date, lines: lines(b.lines) };
+  } else if (op.type === 'returnBill') {
+    const b = op.bill, lb = await DB.get('bills', b.bill_no);
+    o = { bill_no: b.bill_no, branch: lb ? lb.branch : S.branch, type: 'คืน', ref_bill: b.ref_bill, date: b.date, lines: lines(b.lines) };
+  } else if (op.type === 'editBill') {
+    const lb = await DB.get('bills', op.bill_no);
+    o = { bill_no: op.bill_no, branch: lb ? lb.branch : '', type: lb ? lb.type : '', ref_bill: lb ? lb.ref_bill || '' : '', lines: lines(op.lines), existing_only: true };
+  } else if (op.type === 'voidBill') {
+    const lb = await DB.get('bills', op.bill_no);
+    o = { bill_no: op.bill_no, branch: lb ? lb.branch : '', void: true, lines: [], existing_only: true };
+  }
+  if (!o) return;
+  o.id = uid();
+  const q = (await DB.kv.get('offq')) || [];
+  q.push(o); await DB.kv.set('offq', q);
+  setTimeout(offSync, 500);
+}
+
+async function offSync() {
+  if (!offUrl() || !S.token || S.offSyncing) return;
+  S.offSyncing = true;
+  try {
+    let q = (await DB.kv.get('offq')) || [];
+    if (!q.length) { offSetSnap(await offApi('list')); S.offErr = ''; return; }
+    while (q.length) {
+      const batch = q.slice(0, 30);
+      const d = await offApi('bills', { ops: batch });
+      const done = new Set(), alloc = (await DB.kv.get('offAlloc')) || {}, fails = (await DB.kv.get('offFail')) || [];
+      let authStop = false;
+      d.results.forEach((r) => {
+        if (r.ok) { done.add(r.id); alloc[r.bill_no] = r.alloc || []; delete S.offUse[r.bill_no]; return; }
+        if (isAuthErr(r.error) || isTransient(r.error)) { authStop = true; return; }
+        done.add(r.id); delete S.offUse[r.bill_no];
+        fails.push({ at: nowISO(), bill_no: r.bill_no, error: r.error });
+      });
+      // เก็บผลตัดของบิลไว้ 90 วัน (ใช้ทำ Excel ตอนออฟไลน์)
+      const keys = Object.keys(alloc); if (keys.length > 5000) keys.slice(0, keys.length - 5000).forEach((k) => delete alloc[k]);
+      await DB.kv.set('offAlloc', alloc); await DB.kv.set('offFail', fails.slice(-50)); await DB.kv.set('offUse', S.offUse);
+      q = ((await DB.kv.get('offq')) || []).filter((o) => !done.has(o.id));
+      await DB.kv.set('offq', q);
+      offSetSnap(d);
+      if (authStop || !done.size) break;
+    }
+    S.offErr = '';
+  } catch (e) {
+    S.offErr = e.message;
+  } finally { S.offSyncing = false; offBadge(); }
+}
+
+function offStart() {
+  clearInterval(S._offTimer);
+  if (!offUrl()) return;
+  S._offTimer = setInterval(offSync, OFF_EVERY_MS);
+  offSync();
+}
+
+// ตัวเลขบนแท็บ: ใบโอนที่รอสาขานี้กดรับ
+function offBadge() {
+  const b = $('[data-tab="offstock"]');
+  if (!b) return;
+  const n = S.off ? S.off.transfers.filter((x) => x.to === S.branch).length : 0;
+  b.innerHTML = 'สต็อกนอกระบบ' + (n ? ` <span class="off-count">${n}</span>` : '');
+}
+
+/* ---------------- แท็บสต็อกนอกระบบ */
+
+// ที่แสดง: ทุกสาขา (*) หรือสาขาเดียว ทุกคนดูได้ทุกสาขา จะได้ช่วยกันขาย
+function offView() { return $('#off-branch').value || '*'; }
+// สาขาที่ทำรายการ (โอน/แก้ยอด): พนักงาน = สาขาตัวเอง, แอดมิน = สาขาที่เลือก (ถ้าดูทุกสาขา ใช้สาขาที่กำลังขาย)
+function offBranch() { const v = offView(); return !isAdmin() ? S.user.branch : v === '*' ? S.branch : v; }
+
+async function offOpen() {
+  const sel = $('#off-branch'), prev = sel.value;
+  sel.innerHTML = '<option value="*">ทุกสาขา</option>' + S.branches.map((b) => `<option value="${esc(b.code)}">${esc(b.name)}</option>`).join('');
+  sel.value = S.offBranchPicked && prev ? prev : '*';
+  offRender();
+  if (!offUrl()) return;
+  $('#off-msg').textContent = 'กำลังอัปเดตยอด…';
+  await offSync();
+  offRender();
+}
+
+function offRender() {
+  const msg = $('#off-msg');
+  if (!offUrl()) {
+    msg.innerHTML = '<span class="err">ยังไม่ได้ติดตั้งระบบสต็อกนอกระบบ: ให้แอดมินใส่ลิงก์ OFF_URL ใน config.js (ดูวิธีติดตั้ง)</span>';
+    $('#off-table tbody').innerHTML = ''; $('#off-xfers').innerHTML = ''; return;
+  }
+  const view = offView(), mine = offBranch(), q = $('#off-q').value.trim().toLowerCase();
+  const qty = (e, b) => (b === '*' ? S.branches.reduce((t, x) => t + offAvail(e.code, x.code), 0) : offAvail(e.code, b));
+  const all = Array.from(S.off.stock.values()).filter((e) => qty(e, view) > 0)
+    .sort((a, b) => (String(a.code) < String(b.code) ? -1 : 1));
+  const list = q ? all.filter((e) => [e.code, e.name].some((v) => String(v || '').toLowerCase().includes(q))) : all;
+  const pcs = all.reduce((t, e) => t + qty(e, view), 0);
+  const value = all.reduce((t, e) => { const p = findPart(e.code); return t + qty(e, view) * (p ? num(p.price) : 0); }, 0);
+  msg.innerHTML = `${view === '*' ? 'ทุกสาขา' : esc(branchInfo(view).name)}: นอกระบบ <b>${all.length.toLocaleString()}</b> รายการ <b>${pcs.toLocaleString()}</b> ชิ้น · ราคาขายรวม ${money(value)} บาท`
+    + (q ? ` · ค้นเจอ ${list.length}` : '') + (S.off.at ? ` <span class="muted">· ยอด ณ ${esc(String(S.off.at).replace('T', ' ').slice(0, 16))}</span>` : '')
+    + (S.offErr ? ` <span class="err">· อัปเดตไม่สำเร็จ: ${esc(S.offErr)}</span>` : '');
+  const shown = list.slice(0, 500);
+  const brs = view === '*' ? S.branches : [];
+  const ncol = 5 + brs.length;
+  $('#off-table thead').innerHTML = `<tr><th>รหัสอะไหล่</th><th>ชื่ออะไหล่</th>${view === '*'
+    ? brs.map((b) => `<th class="num${b.code === mine ? ' off-mine' : ''}">${esc(b.name)}</th>`).join('') + '<th class="num">รวม</th>'
+    : '<th class="num">คงเหลือนอกระบบ</th>'}<th class="num">ราคาขาย</th>${view === '*' ? '' : '<th>มีที่สาขาอื่น</th>'}<th></th></tr>`;
+  $('#off-table tbody').innerHTML = shown.map((e) => {
+    const p = findPart(e.code);
+    const name = `<td>${esc(e.name || (p && p.name) || '')}${p ? '' : ' <span class="badge">ไม่มีในฐานข้อมูลอะไหล่</span>'}</td>`;
+    const cell = (b) => { const n = offAvail(e.code, b), local = offLocalUse(e.code, b); return `${n ? `<b>${n}</b>` : '<span class="muted">-</span>'}${local ? ` <small class="muted">(รอตัด ${local})</small>` : ''}`; };
+    const canSend = offAvail(e.code, mine) > 0 && (view === '*' || view === mine);
+    const act = `<td>${canSend ? `<button data-off-send="${esc(e.code)}">โอน</button>` : ''}${isAdmin() && view !== '*' ? ` <button data-off-adj="${esc(e.code)}">แก้ยอด</button>` : ''}</td>`;
+    if (view === '*') return `<tr class="off-row"><td>${esc(e.code)}</td>${name}${brs.map((b) => `<td class="num${b.code === mine ? ' off-mine' : ''}">${cell(b.code)}</td>`).join('')}
+      <td class="num"><b>${qty(e, '*')}</b></td><td class="num">${p ? money(p.price) : ''}</td>${act}</tr>`;
+    const others = Object.keys(e.by).filter((b) => b !== view && offAvail(e.code, b) > 0).map((b) => `${branchInfo(b).name} ${offAvail(e.code, b)}`).join(', ');
+    return `<tr class="off-row"><td>${esc(e.code)}</td>${name}<td class="num">${cell(view)}</td><td class="num">${p ? money(p.price) : ''}</td><td class="small">${esc(others)}</td>${act}</tr>`;
+  }).join('') + (list.length > shown.length ? `<tr><td colspan="${ncol}" class="muted">แสดง 500 จาก ${list.length} รายการ พิมพ์ค้นหาเพื่อดูรายการอื่น</td></tr>` : '')
+    || `<tr><td colspan="${ncol}" class="muted">${all.length ? 'ไม่พบ' : (view === '*' ? 'ยังไม่มีอะไหล่นอกระบบ' : 'สาขานี้ยังไม่มีอะไหล่นอกระบบ') + (isAdmin() ? ' กด "นำเข้าไฟล์ผลต่างตรวจนับ" เพื่อเริ่ม' : '')}</td></tr>`;
+  const br = mine;
+  // ใบโอนที่รอรับ
+  const inc = S.off.transfers.filter((x) => x.to === br), out = S.off.transfers.filter((x) => x.from === br);
+  const xrow = (x, kind) => `<tr><td>${kind === 'in' ? `<input type="checkbox" data-xin="${esc(x.id)}" checked>` : ''}</td><td>${esc(String(x.sent_at).replace('T', ' ').slice(0, 16))}</td>
+    <td>${esc(branchInfo(kind === 'in' ? x.from : x.to).name)}</td><td>${esc(x.code)}</td><td>${esc(x.name)}</td><td class="num">${x.qty}</td><td>${esc(x.sent_by)}${x.note ? ' · ' + esc(x.note) : ''}</td>
+    <td><button class="ghost" data-xcancel="${esc(x.id)}">ยกเลิกโอน</button></td></tr>`;
+  const head = (t) => `<thead><tr><th></th><th>ส่งเมื่อ</th><th>${t}</th><th>รหัส</th><th>ชื่อ</th><th class="num">จำนวน</th><th>ผู้ส่ง</th><th></th></tr></thead>`;
+  $('#off-xfers').innerHTML = (inc.length ? `<h3 class="off-title">มีอะไหล่นอกระบบโอนมาให้สาขานี้ ${inc.length} รายการ รอกดรับ</h3>
+      <table class="grid small">${head('จากสาขา')}<tbody>${inc.map((x) => xrow(x, 'in')).join('')}</tbody></table>
+      <div class="actions"><button class="primary" id="off-recv">ได้รับของแล้ว (รายการที่ติ๊ก)</button></div>` : '')
+    + (out.length ? `<h3>โอนออกไปแล้ว รอสาขาปลายทางกดรับ ${out.length} รายการ</h3>
+      <table class="grid small">${head('ไปสาขา')}<tbody>${out.map((x) => xrow(x, 'out')).join('')}</tbody></table>` : '');
+  $('#off-xfers').classList.toggle('hidden', !inc.length && !out.length);
+}
+
+async function offDo(action, body, label, okMsg) {
+  try { const d = await offApi(action, body, label); if (d && d.stock) offSetSnap(d); if (okMsg) toast(okMsg); return d; }
+  catch (e) { toast(e instanceof NetError ? 'ต้องต่ออินเทอร์เน็ตก่อน: ' + e.message : e.message, 7000); return null; }
+}
+
+// โอนไปสาขาอื่น
+function offSendForm(code) {
+  const br = offBranch();
+  const items = [];
+  const box = openModal(`<h2>โอนอะไหล่นอกระบบ จาก${esc(branchInfo(br).name)}</h2>
+    <div class="row"><label>ไปสาขา<select id="ox-to">${S.branches.filter((b) => b.code !== br).map((b) => `<option value="${esc(b.code)}">${esc(b.name)}</option>`).join('')}</select></label>
+      <input id="ox-code" placeholder="ยิงบาร์โค้ด/พิมพ์รหัส แล้วกด Enter"><button type="button" id="ox-search">ค้นหา</button></div>
+    <table class="grid small" style="margin-top:8px"><thead><tr><th>รหัส</th><th>ชื่อ</th><th class="num">มีนอกระบบ</th><th class="num">โอน (ชิ้น)</th><th></th></tr></thead><tbody id="ox-body"></tbody></table>
+    <label>หมายเหตุ<input id="ox-note" placeholder="เช่น ลูกค้าสาขาปลายทางรอ"></label>
+    <p class="small muted">ยอดจะถูกตัดจากสาขานี้ทันที และเข้าสาขาปลายทางเมื่อสาขานั้นกด "ได้รับของแล้ว" ถ้ายังไม่ได้รับ กดยกเลิกโอนได้ ของจะกลับมาสาขานี้</p>
+    <div class="actions"><button data-close>ยกเลิก</button><button class="primary" id="ox-save">โอนออก</button></div>`);
+  const render = () => {
+    $('#ox-body', box).innerHTML = items.map((it, i) => `<tr><td>${esc(it.code)}</td><td>${esc(it.name)}</td><td class="num">${it.max}</td>
+      <td class="num"><input type="number" min="1" max="${it.max}" value="${it.qty}" data-oi="${i}" style="width:70px"></td><td><button class="ghost" data-odel="${i}">✕</button></td></tr>`).join('')
+      || '<tr><td colspan="5" class="muted">ยังไม่มีรายการ</td></tr>';
+  };
+  const add = (c) => {
+    const e = S.off.stock.get(codeKey(c)), max = offAvail(c, br);
+    if (!e || max <= 0) return toast(`${c} ไม่มีนอกระบบที่${branchInfo(br).name}`);
+    const ex = items.find((x) => codeKey(x.code) === codeKey(c));
+    if (ex) ex.qty = Math.min(max, ex.qty + 1); else items.push({ code: e.code, name: e.name || (findPart(c) || {}).name || '', qty: 1, max });
+    render();
+  };
+  $('#ox-code', box).onkeydown = (ev) => { if (ev.key === 'Enter') { ev.preventDefault(); const v = ev.target.value.trim(); if (v) add(v); ev.target.value = ''; } };
+  $('#ox-search', box).onclick = () => {
+    const list = Array.from(S.off.stock.values()).filter((e) => offAvail(e.code, br) > 0);
+    const v = $('#ox-code', box).value.trim().toLowerCase();
+    const hit = list.filter((e) => [e.code, e.name].some((x) => String(x || '').toLowerCase().includes(v))).slice(0, 30);
+    if (hit.length === 1) { add(hit[0].code); $('#ox-code', box).value = ''; return; }
+    toast(hit.length ? 'เจอ ' + hit.length + ' รายการ: ' + hit.slice(0, 8).map((e) => e.code).join(', ') : 'ไม่พบในสต็อกนอกระบบของสาขานี้', 6000);
+  };
+  $('#ox-body', box).oninput = (ev) => { const i = ev.target.dataset.oi; if (i != null) items[i].qty = num(ev.target.value); };
+  $('#ox-body', box).onclick = (ev) => { const d = ev.target.dataset.odel; if (d != null) { items.splice(num(d), 1); render(); } };
+  $('#ox-save', box).onclick = async () => {
+    if (!items.length) return toast('ยังไม่มีรายการ');
+    for (const it of items) if (!(it.qty >= 1 && it.qty <= it.max && Number.isInteger(it.qty))) return toast(`จำนวนโอน ${it.code} ต้องเป็น 1 ถึง ${it.max}`);
+    const to = $('#ox-to', box).value;
+    if (!confirm(`โอน ${items.length} รายการ ${items.reduce((s, x) => s + x.qty, 0)} ชิ้น ไป${branchInfo(to).name}?`)) return;
+    const d = await offDo('send', { from: br, to, items: items.map((x) => ({ code: x.code, name: x.name, qty: x.qty })), note: $('#ox-note', box).value.trim() }, 'กำลังโอน', `โอนไป${branchInfo(to).name}แล้ว รอสาขานั้นกดรับ`);
+    if (d) { closeModal(); offRender(); }
+  };
+  if (code) add(code);
+  render();
+}
+
+// แอดมิน: เพิ่ม/แก้ยอดทีละรหัส
+function offAdjustForm(code) {
+  const br = offBranch();
+  const box = openModal(`<h2>เพิ่ม / แก้ยอดนอกระบบ · ${esc(branchInfo(br).name)}</h2>
+    <form class="form-grid" id="oa-form" autocomplete="off">
+      <label>รหัสอะไหล่ *<input name="code" required value="${esc(code || '')}"></label>
+      <label>ชื่ออะไหล่<input name="name"></label>
+      <label>ยอดเดิม<input name="cur" disabled></label>
+      <label>ยอดใหม่ (ชิ้น) * <small class="muted">ใส่ 0 = ลบออก</small><input name="qty" type="number" min="0" step="1" required></label>
+      <label>หมายเหตุ<input name="note" placeholder="เช่น นับซ้ำแล้ว"></label>
+      <div class="actions"><button type="button" data-close>ยกเลิก</button><button class="primary" type="submit">บันทึก</button></div>
+    </form>`);
+  const f = $('#oa-form', box);
+  const fill = () => {
+    const e = S.off.stock.get(codeKey(f.code.value)), p = findPart(f.code.value);
+    f.name.value = (e && e.name) || (p && p.name) || f.name.value;
+    f.cur.value = e ? num(e.by[br]) : 0;
+  };
+  f.code.onchange = fill; fill();
+  if (code) setTimeout(() => f.qty.focus(), 50);
+  f.onsubmit = async (ev) => {
+    ev.preventDefault();
+    const q = num(f.qty.value);
+    if (!(q >= 0 && Number.isInteger(q))) return toast('ยอดใหม่ต้องเป็นจำนวนเต็ม 0 ขึ้นไป');
+    const d = await offDo('adjust', { branch: br, code: f.code.value.trim(), name: f.name.value.trim(), qty: q, note: f.note.value.trim() }, 'กำลังบันทึก', 'บันทึกยอดแล้ว');
+    if (d) { closeModal(); offRender(); }
+  };
+}
+
+// แอดมิน: นำเข้าไฟล์ "ใบสรุปผลต่างการตรวจนับ" (หรือไฟล์ที่มีคอลัมน์ รหัส + จำนวน)
+async function offImportFile(file) {
+  if (!window.XLSX) return toast('ตัวอ่าน Excel ยังโหลดไม่เสร็จ ลองใหม่อีกครั้ง');
+  let aoa;
+  try { const wb = XLSX.read(await file.arrayBuffer()); aoa = XLSX.utils.sheet_to_json(wb.Sheets[wb.SheetNames[0]], { header: 1, defval: '' }); }
+  catch (e) { return toast('อ่านไฟล์ไม่ได้: ' + e.message); }
+  const cell = (v) => String(v == null ? '' : v).trim();
+  const hi = aoa.findIndex((r) => r.some((c) => /^รหัส(สินค้า|อะไหล่)?$/.test(cell(c))));
+  if (hi < 0) return toast('ไม่พบหัวคอลัมน์ "รหัสสินค้า" ในไฟล์', 6000);
+  const H = aoa[hi].map(cell), col = (...names) => { for (const n of names) { const i = H.indexOf(n); if (i >= 0) return i; } return -1; };
+  const cCode = col('รหัสสินค้า', 'รหัสอะไหล่', 'รหัส'), cName = col('ชื่อสินค้า', 'ชื่ออะไหล่', 'ชื่อ');
+  const cQty = col('ผลต่าง', 'จำนวนนอกระบบ', 'จำนวน', 'ยอดนอกระบบ'), cLoc = col('ตำแหน่งที่นับพบ', 'ตำแหน่ง'), cSt = col('สถานะ');
+  const cSys = col('ยอดระบบ'), cCnt = col('ยอดนับจริง');
+  if (cQty < 0) return toast('ไม่พบคอลัมน์ "ผลต่าง" หรือ "จำนวน"', 6000);
+  const title = aoa.slice(0, hi).map((r) => r.map(cell).join(' ')).join(' ');
+  const guess = S.branches.find((b) => b.name && title.includes(b.name));
+  const rows = [];
+  aoa.slice(hi + 1).forEach((r) => {
+    const code = cell(r[cCode]), qty = Math.round(num(r[cQty]));
+    if (!code || qty <= 0 || (cSt >= 0 && cell(r[cSt]) && cell(r[cSt]) !== 'เกิน')) return;
+    const loc = cLoc >= 0 ? cell(r[cLoc]) : '', p = findPart(code);
+    const warn = [];
+    if (/ขายแล้ว/.test(loc)) warn.push('ตำแหน่งที่นับเขียนว่า "ขายแล้ว"');
+    if (!p) warn.push('ไม่มีรหัสนี้ในฐานข้อมูลอะไหล่');
+    if (qty >= 100) warn.push('จำนวนมาก ควรนับซ้ำ');
+    rows.push({ code: p ? p.code : code, name: cell(r[cName]) || (p && p.name) || '', qty, loc, sys: cSys >= 0 ? num(r[cSys]) : '', cnt: cCnt >= 0 ? num(r[cCnt]) : '',
+      warn, on: !/ขายแล้ว/.test(loc) });
+  });
+  if (!rows.length) return toast('ไม่พบรายการที่นับเกิน (ผลต่างมากกว่า 0) ในไฟล์', 6000);
+  const box = openModal(`<h2>นำเข้าอะไหล่นอกระบบ: ${esc(file.name)}</h2>
+    <div class="row"><label>เข้าสาขา<select id="oi-branch">${S.branches.map((b) => `<option value="${esc(b.code)}">${esc(b.name)}</option>`).join('')}</select></label>
+      <label><input type="radio" name="oi-mode" value="set" checked> แทนยอดเดิมของรหัสนั้น</label>
+      <label><input type="radio" name="oi-mode" value="add"> บวกเพิ่มจากยอดเดิม</label></div>
+    <p class="small">${guess ? `หัวไฟล์ระบุ <b>${esc(guess.name)}</b> · ` : '<b class="err">หัวไฟล์ไม่ระบุสาขา เลือกสาขาให้ถูก</b> · '}ติ๊กออกรายการที่ไม่ใช่ของนอกระบบ (เช่น ของรับเข้าแล้วยังไม่ได้คีย์) แก้จำนวนได้ในช่อง
+      · รายการที่ตำแหน่งเขียนว่า "ขายแล้ว" ไม่ได้ติ๊กไว้ให้ ตรวจก่อน</p>
+    <div class="row"><label><input type="checkbox" id="oi-all" checked> เลือกทั้งหมด</label><label><input type="checkbox" id="oi-warn"> ดูเฉพาะที่ควรตรวจ</label><span id="oi-sum" class="muted"></span></div>
+    <div class="search-results" style="max-height:52vh"><table class="grid small"><thead><tr><th></th><th>รหัส</th><th>ชื่อ</th><th class="num">ยอดระบบ</th><th class="num">นับจริง</th><th class="num">นอกระบบ</th><th>ตำแหน่งที่นับพบ</th><th>ควรตรวจ</th></tr></thead><tbody id="oi-body"></tbody></table></div>
+    <div class="actions"><button data-close>ยกเลิก</button><button class="primary" id="oi-save">นำเข้า</button></div>`);
+  $('#oi-branch', box).value = guess ? guess.code : offBranch();
+  const sum = () => { const on = rows.filter((r) => r.on); $('#oi-sum', box).textContent = `เลือก ${on.length} จาก ${rows.length} รายการ · ${on.reduce((s, r) => s + r.qty, 0).toLocaleString()} ชิ้น`; };
+  const render = () => {
+    const only = $('#oi-warn', box).checked;
+    $('#oi-body', box).innerHTML = rows.map((r, i) => (only && !r.warn.length ? '' : `<tr class="${r.warn.length ? 'off-warn' : ''}"><td><input type="checkbox" data-on="${i}" ${r.on ? 'checked' : ''}></td>
+      <td>${esc(r.code)}</td><td>${esc(r.name)}</td><td class="num">${r.sys}</td><td class="num">${r.cnt}</td>
+      <td class="num"><input type="number" min="1" step="1" value="${r.qty}" data-q="${i}" style="width:70px"></td><td class="small">${esc(r.loc)}</td><td class="small err">${esc(r.warn.join(' · '))}</td></tr>`)).join('');
+    sum();
+  };
+  $('#oi-body', box).onchange = (e) => {
+    if (e.target.dataset.on != null) rows[num(e.target.dataset.on)].on = e.target.checked;
+    if (e.target.dataset.q != null) rows[num(e.target.dataset.q)].qty = Math.max(0, Math.round(num(e.target.value)));
+    sum();
+  };
+  $('#oi-all', box).onchange = (e) => { rows.forEach((r) => { r.on = e.target.checked; }); render(); };
+  $('#oi-warn', box).onchange = render;
+  $('#oi-save', box).onclick = async () => {
+    const items = rows.filter((r) => r.on && r.qty > 0).map((r) => ({ code: r.code, name: r.name, qty: r.qty }));
+    if (!items.length) return toast('ยังไม่ได้เลือกรายการ');
+    const br = $('#oi-branch', box).value, mode = box.querySelector('[name=oi-mode]:checked').value;
+    if (!confirm(`นำเข้า ${items.length} รายการ ${items.reduce((s, x) => s + x.qty, 0).toLocaleString()} ชิ้น เข้าสต็อกนอกระบบ${branchInfo(br).name} (${mode === 'add' ? 'บวกเพิ่ม' : 'แทนยอดเดิม'})?`)) return;
+    const d = await offDo('import', { branch: br, mode, items, ref: file.name, note: 'นำเข้าจาก ' + file.name }, 'กำลังนำเข้า');
+    if (d) {
+      closeModal(); toast(`นำเข้าแล้ว เปลี่ยนยอด ${d.changed} รายการ`);
+      $('#off-branch').value = br; S.offBranchPicked = true;
+      offRender();
+    }
+  };
+  render();
+}
+
+async function offHistory() {
+  const br = offView(), from = addDays(todayISO(), -90);
+  let rows;
+  try { rows = await offApi('history', { branch: br, from, code: $('#off-q').value.trim() && findPart($('#off-q').value.trim()) ? $('#off-q').value.trim() : '' }, 'กำลังโหลดประวัติ'); }
+  catch (e) { return toast(e.message, 6000); }
+  openModal(`<h2>ประวัติสต็อกนอกระบบ · ${br === '*' ? 'ทุกสาขา' : esc(branchInfo(br).name)} <small class="muted">90 วันล่าสุด</small></h2>
+    <div class="search-results" style="max-height:65vh"><table class="grid small"><thead><tr><th>เวลา</th><th>สาขา</th><th>รายการ</th><th>รหัส</th><th>ชื่อ</th><th class="num">เปลี่ยน</th><th class="num">คงเหลือ</th><th>อ้างอิง</th><th>ผู้ทำ</th><th>หมายเหตุ</th></tr></thead>
+    <tbody>${rows.map((r) => `<tr><td>${esc(r.at.replace('T', ' ').slice(0, 16))}</td><td>${esc(branchInfo(r.branch).name)}</td><td>${esc(r.kind)}</td><td>${esc(r.code)}</td><td>${esc(r.name)}</td>
+      <td class="num ${r.change < 0 ? 'err' : 'ok'}">${r.change > 0 ? '+' : ''}${r.change}</td><td class="num">${r.balance}</td><td>${esc(r.ref)}</td><td>${esc(r.by)}</td><td class="small">${esc(r.note)}</td></tr>`).join('')
+      || '<tr><td colspan="10" class="muted">ไม่มีประวัติ</td></tr>'}</tbody></table></div>
+    <div class="actions"><button data-close>ปิด</button></div>`);
+}
+
+function offExportStock() {
+  const view = offView(), brs = view === '*' ? S.branches.map((b) => b.code) : [view];
+  const tot = (e) => brs.reduce((t, b) => t + offAvail(e.code, b), 0);
+  const list = Array.from(S.off.stock.values()).filter((e) => tot(e) > 0).sort((a, b) => (String(a.code) < String(b.code) ? -1 : 1));
+  const rows = [{ s: 1, v: ['รหัสอะไหล่', 'ชื่ออะไหล่', ...brs.map((b) => branchInfo(b).name), ...(brs.length > 1 ? ['รวม'] : []), 'ราคาขาย', 'รวมราคาขาย'] }];
+  list.forEach((e) => { const p = findPart(e.code), q = tot(e); rows.push({ s: 2, v: [e.code, e.name || (p && p.name) || '', ...brs.map((b) => offAvail(e.code, b) || ''), ...(brs.length > 1 ? [q] : []), p ? num(p.price) : '', p ? round2(q * num(p.price)) : ''] }); });
+  rows.push({ s: 4, v: ['รวม', list.length + ' รายการ', ...brs.map((b) => list.reduce((t, e) => t + offAvail(e.code, b), 0)), ...(brs.length > 1 ? [list.reduce((t, e) => t + tot(e), 0)] : []), '', ''] });
+  xlsxDownload([{ name: 'สต็อกนอกระบบ', freeze: true, cols: [20, 40, ...brs.map(() => 11), ...(brs.length > 1 ? [9] : []), 12, 14], rows }], `สต็อกนอกระบบ_${view === '*' ? 'ทุกสาขา' : branchInfo(view).name}_${todayISO()}.xlsx`);
+}
+
+function bindOff() {
+  $('#off-branch').onchange = () => { S.offBranchPicked = true; offRender(); };
+  $('#off-q').oninput = offRender;
+  $('#btn-off-refresh').onclick = async () => { await offSync(); offRender(); if (!S.offErr) toast('อัปเดตยอดแล้ว'); };
+  $('#btn-off-send').onclick = () => offSendForm('');
+  $('#btn-off-add').onclick = () => offAdjustForm('');
+  $('#btn-off-import').onclick = () => $('#off-file').click();
+  $('#off-file').onchange = (e) => { if (e.target.files[0]) offImportFile(e.target.files[0]); e.target.value = ''; };
+  $('#btn-off-history').onclick = offHistory;
+  $('#btn-off-xls').onclick = offExportStock;
+  $('#off-table').onclick = (e) => {
+    const s = e.target.dataset.offSend, a = e.target.dataset.offAdj;
+    if (s) offSendForm(s); if (a) offAdjustForm(a);
+  };
+  $('#off-xfers').onclick = async (e) => {
+    if (e.target.id === 'off-recv') {
+      const ids = $$('[data-xin]:checked', $('#off-xfers')).map((x) => x.dataset.xin);
+      if (!ids.length) return toast('ติ๊กรายการที่ได้รับก่อน');
+      if (await offDo('receive', { ids }, 'กำลังบันทึกรับของ', `รับเข้าสต็อกนอกระบบแล้ว ${ids.length} รายการ`)) offRender();
+    }
+    const c = e.target.dataset.xcancel;
+    if (c && confirm('ยกเลิกใบโอนนี้? ของจะกลับเข้าสาขาที่โอนออก')) { if (await offDo('cancel', { ids: [c] }, 'กำลังยกเลิก', 'ยกเลิกโอนแล้ว')) offRender(); }
+  };
+}
+
+/* ---------------- ผลตัดนอกระบบของบิล (ใช้ทำรายงาน/Excel) */
+
+// คืนค่า Map เลขบิล -> Map รหัส -> จำนวนที่ตัดนอกระบบ (บิลคืนเป็นค่าบวกเหมือนกัน)
+async function offAllocsFor(bills) {
+  if (!offUrl()) return { map: new Map(), note: '' };
+  const nos = bills.map((b) => b.bill_no);
+  const map = new Map(), put = (no, code, q) => {
+    if (!map.has(no)) map.set(no, new Map());
+    const m = map.get(no), k = codeKey(code); m.set(k, (m.get(k) || 0) + Math.abs(num(q)));
+  };
+  let note = '';
+  try {
+    await offSync();
+    for (let i = 0; i < nos.length; i += 2000) (await offApi('allocs', { bill_nos: nos.slice(i, i + 2000) })).forEach((r) => put(r.bill_no, r.code, r.qty));
+  } catch (e) {
+    note = 'ดึงข้อมูลนอกระบบจากระบบไม่ได้ (' + e.message + ') ใช้ข้อมูลในเครื่องแทน';
+    const alloc = (await DB.kv.get('offAlloc')) || {};
+    nos.forEach((no) => (alloc[no] || []).forEach((a) => put(no, a.code, a.qty)));
+  }
+  // บิลที่ยังไม่ได้ส่ง/ยังไม่ได้ตัด: ใช้ยอดที่จดไว้ตอนขาย
+  nos.forEach((no) => { if (!map.has(no) && S.offUse && S.offUse[no]) { Object.entries(S.offUse[no].codes).forEach(([k, q]) => put(no, k, q)); note = note || 'มีบิลที่ยังไม่ได้ส่งขึ้นระบบ ยอดนอกระบบของบิลนั้นเป็นยอดประมาณ'; } });
+  return { map, note };
+}
+
+// แตกบรรทัดของบิลเป็นส่วนในระบบ / นอกระบบ ตามจำนวนที่ตัดไว้ (รหัสเดียวกันหลายบรรทัด ตัดจากบรรทัดแรกก่อน)
+function offSplitLines(b, lines, offMap) {
+  const left = new Map(offMap.get(b.bill_no) || []);
+  const out = [];
+  lines.forEach((l) => {
+    const k = codeKey(l.code), q = Math.abs(num(l.qty)), sign = num(l.qty) < 0 ? -1 : 1;
+    const o = Math.min(q, left.get(k) || 0);
+    if (o) left.set(k, left.get(k) - o);
+    if (q - o > 0 || !q) out.push({ l, qty: sign * (q - o), off: false });
+    if (o > 0) out.push({ l, qty: sign * o, off: true });
+  });
+  return out;
+}
+
+/* ---------------- ตัวเขียน Excel ที่ใส่สีตัวอักษรได้ (SheetJS รุ่นฟรีใส่สีไม่ได้) */
+// sheets: [{ name, cols: [ความกว้าง], rows: [{ v: [ค่า...], s: แบบ }] }]
+// แบบ s: 0 ปกติ, 1 หัวตาราง, 2 ตัวแดง, 3 ตัวหนา, 4 ตัวแดงหนา, 5 หัวข้อหมวดนอกระบบ (แดงหนา พื้นชมพู), 6 หัวข้อหมวดในระบบ (หนา พื้นฟ้า)
+function xlsxBlob(sheets) {
+  const enc = new TextEncoder();
+  const x = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f]/g, '');
+  const colName = (i) => { let s = ''; i++; while (i) { const m = (i - 1) % 26; s = String.fromCharCode(65 + m) + s; i = Math.floor((i - 1) / 26); } return s; };
+  const files = [];
+  const sheetXml = (sh) => {
+    const rows = sh.rows.map((r, ri) => `<row r="${ri + 1}">` + r.v.map((v, ci) => {
+      if (v === '' || v == null) return r.s ? `<c r="${colName(ci)}${ri + 1}" s="${r.s}"/>` : '';
+      const ref = colName(ci) + (ri + 1), st = r.s ? ` s="${r.s}"` : '';
+      return typeof v === 'number' && isFinite(v) ? `<c r="${ref}"${st}><v>${v}</v></c>` : `<c r="${ref}"${st} t="inlineStr"><is><t xml:space="preserve">${x(v)}</t></is></c>`;
+    }).join('') + '</row>').join('');
+    const cols = sh.cols && sh.cols.length ? '<cols>' + sh.cols.map((w, i) => `<col min="${i + 1}" max="${i + 1}" width="${w}" customWidth="1"/>`).join('') + '</cols>' : '';
+    return `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><sheetViews><sheetView workbookViewId="0">${sh.freeze ? '<pane ySplit="1" topLeftCell="A2" activePane="bottomLeft" state="frozen"/>' : ''}</sheetView></sheetViews>${cols}<sheetData>${rows}</sheetData></worksheet>`;
+  };
+  const names = sheets.map((s, i) => (String(s.name || 'Sheet' + (i + 1)).replace(/[\\/?*[\]:]/g, ' ').slice(0, 31)));
+  files.push(['[Content_Types].xml', `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/><Override PartName="/xl/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml"/>${sheets.map((s, i) => `<Override PartName="/xl/worksheets/sheet${i + 1}.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/>`).join('')}</Types>`]);
+  files.push(['_rels/.rels', '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="xl/workbook.xml"/></Relationships>']);
+  files.push(['xl/workbook.xml', `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><sheets>${names.map((n, i) => `<sheet name="${x(n)}" sheetId="${i + 1}" r:id="rId${i + 1}"/>`).join('')}</sheets></workbook>`]);
+  files.push(['xl/_rels/workbook.xml.rels', `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">${sheets.map((s, i) => `<Relationship Id="rId${i + 1}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet" Target="worksheets/sheet${i + 1}.xml"/>`).join('')}<Relationship Id="rId${sheets.length + 1}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles" Target="styles.xml"/></Relationships>`]);
+  const font = (b, red) => `<font>${b ? '<b/>' : ''}<sz val="11"/>${red ? '<color rgb="FFFF0000"/>' : ''}<name val="Tahoma"/></font>`;
+  const xf = (f, fill) => `<xf numFmtId="0" fontId="${f}" fillId="${fill}" borderId="0" xfId="0"${f ? ' applyFont="1"' : ''}${fill ? ' applyFill="1"' : ''}/>`;
+  files.push(['xl/styles.xml', `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><styleSheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><fonts count="4">${font(0, 0)}${font(1, 0)}${font(0, 1)}${font(1, 1)}</fonts><fills count="5"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill><fill><patternFill patternType="solid"><fgColor rgb="FFE8EDF3"/></patternFill></fill><fill><patternFill patternType="solid"><fgColor rgb="FFFDE2E2"/></patternFill></fill><fill><patternFill patternType="solid"><fgColor rgb="FFDDEBFA"/></patternFill></fill></fills><borders count="1"><border/></borders><cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs><cellXfs count="7">${xf(0, 0)}${xf(1, 2)}${xf(2, 0)}${xf(1, 0)}${xf(3, 0)}${xf(3, 3)}${xf(1, 4)}</cellXfs><cellStyles count="1"><cellStyle name="Normal" xfId="0" builtinId="0"/></cellStyles></styleSheet>`]);
+  sheets.forEach((s, i) => files.push([`xl/worksheets/sheet${i + 1}.xml`, sheetXml(s)]));
+  return new Blob([zipStore(files.map(([n, t]) => [enc.encode(n), enc.encode(t)]))], { type: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet' });
+}
+let CRC_T = null;
+function crc32(b) {
+  if (!CRC_T) { CRC_T = new Uint32Array(256); for (let n = 0; n < 256; n++) { let c = n; for (let k = 0; k < 8; k++) c = c & 1 ? 0xEDB88320 ^ (c >>> 1) : c >>> 1; CRC_T[n] = c >>> 0; } }
+  let c = 0xFFFFFFFF; for (let i = 0; i < b.length; i++) c = CRC_T[(c ^ b[i]) & 0xFF] ^ (c >>> 8);
+  return (c ^ 0xFFFFFFFF) >>> 0;
+}
+// zip แบบไม่บีบอัด (พอสำหรับไฟล์ Excel)
+function zipStore(files) {
+  const parts = [], central = []; let off = 0;
+  const u16 = (v) => [v & 255, (v >>> 8) & 255], u32 = (v) => [v & 255, (v >>> 8) & 255, (v >>> 16) & 255, (v >>> 24) & 255];
+  files.forEach(([name, data]) => {
+    const crc = crc32(data);
+    const common = [...u16(20), ...u16(0x0800), ...u16(0), ...u16(0), ...u16(0x21), ...u32(crc), ...u32(data.length), ...u32(data.length), ...u16(name.length), ...u16(0)];
+    const local = new Uint8Array([...u32(0x04034b50), ...common]);
+    parts.push(local, name, data);
+    central.push(new Uint8Array([...u32(0x02014b50), ...u16(20), ...common, ...u16(0), ...u16(0), ...u16(0), ...u32(0), ...u32(off)]), name);
+    off += local.length + name.length + data.length;
+  });
+  const csize = central.reduce((s, p) => s + p.length, 0);
+  const end = new Uint8Array([...u32(0x06054b50), ...u16(0), ...u16(0), ...u16(files.length), ...u16(files.length), ...u32(csize), ...u32(off), ...u16(0)]);
+  return new Blob([...parts, ...central, end]);
+}
+function xlsxDownload(sheets, filename) {
+  const url = URL.createObjectURL(xlsxBlob(sheets));
+  const a = document.createElement('a'); a.href = url; a.download = filename; document.body.appendChild(a); a.click();
+  setTimeout(() => { URL.revokeObjectURL(url); a.remove(); }, 2000);
 }
 
 boot().catch((e) => { document.body.innerHTML = '<p style="padding:20px;color:#b3261e">เปิดแอปไม่สำเร็จ: ' + esc(e.message) + '</p>'; });
